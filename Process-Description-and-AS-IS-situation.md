@@ -4,7 +4,7 @@ Nussbaum’s daily bread is the manufacturing and distribution of valves, instal
 # The Process Context: Where it all Happens
 The process under observation is Nussbaum’s initial procurement process.  Put very simply, the process describes the activities to be taken if a product is sold for the very first time. It’s main goals are a well-ordered,  practicable and timely processing of initial procurement instances as well as the new product’s inclusion into Nussbaum’s product portfolio. The initial procurement process unites all steps, from the order itself, it’s assembly or production, to the new articles package and clearance for sales.
 
-![](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/DigiBP_Kalari.wiki/To-Be-Part1.PNG)
+![](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/DigiBP_Kalari.wiki/Strategic%20Process.PNG)
 
 # The Parties Involved: Departments Concerned
 ## “Produktmanagement” EP: The Product Management
