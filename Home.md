@@ -2,5 +2,5 @@
 
 Wiki page for the kalari project team
 
-- [How to Markdown](https://github.com/DigiBP/DigiBP_Kalari/wiki/Markdown)
+- [As-Is-situation](https://github.com/DigiBP/DigiBP_Kalari/wiki/As-Is-situation)
 - [As-Is Process](https://github.com/DigiBP/DigiBP_Kalari/wiki/As-Is-Process)
