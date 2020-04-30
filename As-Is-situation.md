@@ -7,6 +7,7 @@ The process under observation is Nussbaum’s initial procurement process.  Put 
 ![](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/DigiBP_Kalari.wiki/Strategic%20Process.PNG)
 
 # The Parties Involved: Departments Concerned
+![][https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/DigiBP_Kalari.wiki/Departments_v2.jpg]
 ## “Produktmanagement” EP: The Product Management
 The EP is the interface between Nussbaum and it’s external clients. In other words, the department ensures that client’s demands and requirements related to the company’s product assortment are reflected and taken-care of internally. The team’s main tasks are:
 -	Ensuring communication and regular contact with key partners and clients
