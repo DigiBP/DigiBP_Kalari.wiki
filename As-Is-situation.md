@@ -1,4 +1,4 @@
-# The Company: A Brief Profile of Nussbaum AG
+# The Company: A Brief Profile of RN AG
 Nussbaum’s daily bread is the manufacturing and distribution of valves, installation systems as well as other housing technologies. As a direct distributor, the company constantly is in direct communication with the experts on the building sites, receiving orders as well as feedback about product quality as well as suggestions for new projects and developments unfiltered from the respective subject matter experts mainly via digital channels such as their online shop or E-Mail. A vast majority of the products sold is produced by Nussbaum’s own means and materials of production and on their main production facility in Olten. Just a small portion of the firm’s product portfolio is re-sold from third party producers.
 
 # The Process Context: Where it all Happens
