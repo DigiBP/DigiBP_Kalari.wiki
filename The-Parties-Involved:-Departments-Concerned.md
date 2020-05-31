@@ -60,7 +60,5 @@
 In the procurement process the department MI create sales prices and maintains sales conditions in SAP. </p>
 
 ## „Support, Projekte und Distribution“ LS: Logistic Support
-<p align=justify> The LS’ main activities are the support of the logistic department as well as procurement and sales distribution.
-
-In the procurement process the department MI organizes the packaging, storage locations and warehouse administration.
+<p align=justify> The LS’ main activities are the support of the logistic department as well as procurement and sales distribution. In the procurement process the department LS organizes the packaging, storage locations and warehouse administration.
 </p>
