@@ -9,6 +9,7 @@ In the first scenario the data collected by the chatbot is added as a new row in
 #### 00_Figure_Dialogflow
  
 The POST body sent to Integromat contains the following values:
+
 {<br>
 "productName": productName,<br>
 "ProductSpecification": ProductSpecification,<br>
@@ -28,6 +29,7 @@ The POST body sent to Integromat contains the following values:
 Starting the process in Camunda is triggered by the following HTTP Post request.
 
 The body of the HTTP POST Request with exemplary values is:
+
 {<br>
 "variables": {"productName" : {"value" : "pipe", "type": "String"},<br>
 "ProductSpecification" : {"value" : "100x20x30", "type": "String"},<br>
@@ -73,6 +75,7 @@ The production timeslot is scheduled in the production department’s calendar b
  
 
 The POST body sent to Integromat to schedule the production timeslot contains the following values:
+
 {<br>
 "material1": material1,<br>
 "amountmaterial1": amountmaterial1,<br>
@@ -97,6 +100,7 @@ The POST body sent to Integromat to schedule the production timeslot contains th
 Previously entered data in the spreadsheet “Basic Data Sheet Dialogflow” is inserted into the “Master Data Spreadsheet”, illustratively representing Hazelnut’s SAP.
 
 The POST body sent to Integromat is:
+
 {<br>
 "productName": productName,<br>
 “PrdouctSpecification”: ProductSpecification,<br>
@@ -114,6 +118,7 @@ The POST body sent to Integromat is:
 The quotation data received from the contacted suppliers is collected by the spreadsheet “Quote Request Answers” to be processed in Camunda.
 
 An exemplary representation of the collected variables sent to Camunda reads as follows:
+
 {<br>
 "priceperUnitCheap":"16",<br>
 "minimumQuantityCheap":"10",<br>
@@ -131,6 +136,7 @@ An exemplary representation of the collected variables sent to Camunda reads as 
 
 Order data from the selected supplier is collected in the spreadsheet “Quote Request Answer”. The order is sent to the supplier and, simultaneously, the spreadsheet “Master Data Spreadsheet” illustratively representing the company’s SAP is updated with this order data.
 An example of the collected order data contains the following, illustrative values:
+
 {<br>
 “supplier_selected”:”supplier6”;<br>
 “productName”:”valve”,<br>
@@ -146,6 +152,7 @@ An example of the collected order data contains the following, illustrative valu
 This scenario fulfills the function of calculating the material cost estimate and the sales price. The relevant data is looked for in the “Master Data Spreadsheet” (representing Hazelnuts’ SAP) and inserted into the “Calculation Spreadsheet”. The calculated values are updated in the “Master Data Sheet” and, simultaneously, sent to Camunda.
 
 The Post request to Camunda contains the following exemplary values:
+
 {<br>
 "IndirectMaterialLabourCosts":"2",<br>
 "OverheadCostAllocation":"2",<br>
