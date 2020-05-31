@@ -13,4 +13,4 @@ A third, very important part relates to the efficiency of the process. Although 
 There is, furthermore, no control over the data filled into the Laufblatt. It might therefore happen that the physical documentation has to be sent back to the organizational unit taking care of the previous process step in order to demand a completion of the new launch’s data contained on the Laufblatt.
 
 Communication between both, internal and external parties furthermore takes place on an individual, non-structured or controlled basis. This, again, leaves room for interpretation and misunderstanding and for a non-completeness of the information sent or received. There is, furthermore, no centralized storage of E-Mail communication, leaving Hazlenut Ltd. with the risk of relying on individual’s mailboxes only.
-<\p>
+</p>
