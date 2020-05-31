@@ -6,7 +6,7 @@ Integromat scenarios serve the purpose of implementing service integration in th
 In the first scenario the data collected by the chatbot is added as a new row in the spreadsheet “Basic Data Sheet Dialogflow” after which the procurement process is started by the second scenario.
 
 ![00_Figure_Dialogflow](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/00_Figure_Dialogflow.png)
-#### 00_Figure_Dialogflow
+##### 00_Figure_Dialogflow
  
 The POST body sent to Integromat contains the following values:
 
