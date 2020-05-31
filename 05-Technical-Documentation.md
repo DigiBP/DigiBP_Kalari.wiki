@@ -1,5 +1,5 @@
 #### Contents:
-[1. Dialogflow Description](#1-installations-for-digibp-lecture-2)
+[1. Dialogflow Description](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#dialogflow-description)
 
 [2. Integromat Scenarios of the Procurement Process of Hazlenut Ltd.](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#dialogflow-description)
 
