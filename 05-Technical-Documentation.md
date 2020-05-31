@@ -23,10 +23,8 @@ The entity “any” behind the prompt of ProductSpecification allows the user t
 All of the parameters listed here are mandatory inputs as they are marked as “required” and will be further used in the initial procurement process. As the chatbot, too, is a first prototype version of how it could look like in reality, the parameters, intents and entities could be further complemented by additional information needed by the company under observation.
 
 ### Overview of the conversation in Dialogflow
-##### 01 Overview of the conversation in Dialogflow 
 ![01 Overview of the conversation in Dialogflow ](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/01_Overview_of_the_conversation_in_Dialogflow.png)
 
-##### 02 Overview of the conversation in Dialogflow Part 2
 ![02 Overview of the conversation in Dialogflow](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_Overview_of_the_conversation_in_Dialogflow.png)
 
 -------------------------------------------------------
