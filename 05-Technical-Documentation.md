@@ -3,8 +3,6 @@
 
 [2. Integromat Scenarios of the Procurement Process of Hazlenut Ltd.](#2-registration-for-digibp-lecture-3)
 
-[4. Registrations for DigiBP Lecture 6](#4-registrations-for-digibp-lecture-5)
-
 ## Dialogflow Description
 
 <p align=justify> To trigger the process in the process engine, a person from the R&D department is having a conversation with a Google Dialogflow Chatbot. The chatbot requests various information about the new launch such as the product’s name or additional specifications from the user. Advantages of collecting the data through the chatbot are to make data collection more entertaining, enhance the data completeness and ensure that the process is directly triggered as soon as all data is available. </p>
@@ -207,5 +205,3 @@ The Post request to Camunda contains the following exemplary values:
 "ProfitMargin":"3",<br>
 "SalesPrice":"17"<br>
 }<br>
-
-## 4. Registrations for DigiBP Lecture 6
