@@ -8,10 +8,10 @@ As depicted in Figure 3, however, the general process conduct, the parties invol
 
 ## Step 2: Creating the To-Be Process through Automation
 
-## Introducing a Chatbot to the Data Collection
-As a very first additional improvement, the formerly manually filling out of the Camunda form was taken over by a newly implemented chatbot.
+### Introducing a Chatbot to the Data Collection
+<p align=justify>As a very first additional improvement, the formerly manually filling out of the Camunda form was taken over by a newly implemented chatbot.
 The introduction of a chatbot to the process implies various improvements: firstly, the chatbot is trained to process commonly used expressions. This allows for a standardization of user entries allowing for a later automatic re-use and recognition of the terms entered. The chatbot furthermore ensures the completeness of user entries: all necessary fields have been flagged as “mandatory”, leaving the chatbot asking for further information until he has received the necessary inputs. An additional advantage is found in the chatbot asking whether it is a completely new or an already existing product in the beginning. In the former process versions, human intervention was needed in case of an already existing offer being brought to the initial procurement process. If the user says “no” to the question whether it is a completely new offering, the process is automatically terminated by the chatbot directing the user to a discussion with their supervisor. 
-A gain in efficiency is experienced in the chatbot’s structured and automated data collection: everything the user enters is filled into a Google spreadsheet, automatically propagating the afore-mentioned Camunda form via Integromat. 
+A gain in efficiency is experienced in the chatbot’s structured and automated data collection: everything the user enters is filled into a Google spreadsheet, automatically propagating the afore-mentioned Camunda form via Integromat. </p>
 ### Amend Additional Dispatch Data
 The chatbot’s questions are answered by members of Hazlenut’s R&D department. The task amend additional dispatch data considers the fact that procurement managers might have deeper technical knowledge and additional information on the components to be procured such as sizes, materials etc. Currently, this human task is a non-mandatory placeholder to be specified in case of the automated process being brought to use in reality. 
 ## Automated Request for Quotation
