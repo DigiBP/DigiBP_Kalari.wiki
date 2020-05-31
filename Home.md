@@ -2,7 +2,7 @@
 
 This is the Wiki space containing all relevant project information and documentation of the digitization project from team Kalari.
 
-### Contents
+### Content
 - [01 Project context, Domain and Scenario](https://github.com/DigiBP/DigiBP_Kalari/wiki/01-Project-context,-Domain-and-Scenario)
 
 - [02 The Parties Involved: Departments Concerned](https://github.com/DigiBP/DigiBP_Kalari/wiki/02-The-Parties-Involved:-Departments-Concerned)
