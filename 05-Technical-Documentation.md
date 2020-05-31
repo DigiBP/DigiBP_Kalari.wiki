@@ -9,17 +9,17 @@ In the first scenario the data collected by the chatbot is added as a new row in
 #### 00_Figure_Dialogflow
  
 The POST body sent to Integromat contains the following values:
-{
-"productName": productName,
-"ProductSpecification": ProductSpecification,
-"newProduct": newProduct,
-"inhouseproduction": inhouseproduction,
-"comment": comment,
-"testreport": testreport,
-"latestarrivaldate": latestarrivaldate,
-"productioncw": productioncw,
-"plannedLaunch": plannedLaunch,
-}
+{<br>
+"productName": productName,<br>
+"ProductSpecification": ProductSpecification,<br>
+"newProduct": newProduct,<br>
+"inhouseproduction": inhouseproduction,<br>
+"comment": comment,<br>
+"testreport": testreport,<br>
+"latestarrivaldate": latestarrivaldate,<br>
+"productioncw": productioncw,<br>
+"plannedLaunch": plannedLaunch,<br>
+}<br>
 
 
 #### 01_Figure_Start_Process
