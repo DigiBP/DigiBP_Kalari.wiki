@@ -11,6 +11,10 @@ Figure 3: Digitalizing the As-Is Process (Step 1)
 
 ## Step 2: Creating the To-Be Process through Automation
 
+![Figure 4: Automated To-Be Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Figure 4.png)
+
+####Figure 4: Automated To-Be Process
+
 ### Introducing a Chatbot to the Data Collection
 <p align=justify>As a very first additional improvement, the formerly manually filling out of the Camunda form was taken over by a newly implemented chatbot.
 The introduction of a chatbot to the process implies various improvements: firstly, the chatbot is trained to process commonly used expressions. This allows for a standardization of user entries allowing for a later automatic re-use and recognition of the terms entered. The chatbot furthermore ensures the completeness of user entries: all necessary fields have been flagged as “mandatory”, leaving the chatbot asking for further information until he has received the necessary inputs. An additional advantage is found in the chatbot asking whether it is a completely new or an already existing product in the beginning. In the former process versions, human intervention was needed in case of an already existing offer being brought to the initial procurement process. If the user says “no” to the question whether it is a completely new offering, the process is automatically terminated by the chatbot directing the user to a discussion with their supervisor.
