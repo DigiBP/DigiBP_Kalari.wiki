@@ -65,7 +65,7 @@ Suppliers with a high and medium ranking are selected to be sent a price quotati
 The supplier E-Mail-address is collected from the tab “Supplier Address Information”.
 
 ![02_2_Figure_Supplier_Quotation_Mail](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_2_Figure_Supplier_Quotation_Mail.png)
-#### 02_2_Figure_Supplier_Quotation_Mail
+#### 02_3_Figure_Supplier_Quotation_Mail
 
 ![02_4_Figure_Supplier_Quotation_Form](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_4_Figure_Supplier_Quotation_Form.png) 
 #### 02_4_Figure_Supplier_Quotation_Form
