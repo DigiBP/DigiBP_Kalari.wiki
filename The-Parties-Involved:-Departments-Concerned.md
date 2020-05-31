@@ -9,7 +9,7 @@ The EP is the interface between Hazlenut Ltd. and its external clients. In other
 -	Creation, maintenance and servicing of technical documentation such as catalogues, technical books, assembly instructions or technical data sheets
 
 Put very briefly, the team’s main responsibility is the translation of external requirements and demands into the corresponding internal activities. 
-„Technische Redaktion“ ET: Technical Editing
+## „Technische Redaktion“ ET: Technical Editing
 Whereas the EP takes over the overall orchestration of customer demands and requirements, the ET, as its name indicates, is the specialist department concerning the publishing of technical details and specification related to Hazlenut’s products. The team’s main tasks include:
 
 -	Creation of planning and support tools, practices and policies such as assemblies, standards, guidelines and calculation tools
@@ -18,13 +18,13 @@ Whereas the EP takes over the overall orchestration of customer demands and requ
 -	Compilation of technical product documentation as well as the maintenance of product details in the PIM (“Produktinformationsmanagement-System”)
 
 In the procurement process the department is responsible for arranging the management of sales articles e.g. product documentation or product details.
-„Produktionsplanung und –Steuerung“ LP: Production Planning and Control
+## „Produktionsplanung und –Steuerung“ LP: Production Planning and Control
 The LP is entrusted with tasks commonly associated with AVOR, job and work preparation, in Switzerland. The team’s responsibilities comprise all internal measures necessary to ensure a smooth product preparation process. The term technical production preparation is also commonly used for these activities, including the following responsibilities:
 
 -	Linkage between design and production
 -	Production planning and controlling
 -	Arranging and preparing the product’s technical production
-„Beschaffung“ LB: Procurement
+## „Beschaffung“ LB: Procurement
 As the team’s name indicates, the LB is responsible for everything related to the procurement of materials, components and products to be further processed or re-sold by Hazlenut. The team’s main activities are:
 
 -	Managing project-related purchasing lists
@@ -33,7 +33,7 @@ As the team’s name indicates, the LB is responsible for everything related to 
 -	Taking strategic procurement decisions
 
 In the procurement process the department is responsible for the initial procurement preparation and later to trigger the initial procurement.
-„Mgmt.-System and Artikel-Stammverwaltung“ EM: Mgmt. System and Master Data Mgmt.
+## „Mgmt.-System and Artikel-Stammverwaltung“ EM: Mgmt. System and Master Data Mgmt.
 Put very shortly, this team is responsible for the maintenance and inclusion of new product details into Hazlenut’s master data management in SAP. Typical activities include:
 
 -	Creation and management of new products in SAP
@@ -49,7 +49,7 @@ Very generally, the DF ensures an effective management of the company’s financ
 -	Supporting business activities with the necessary financial means but also ensuring control over the firm’s spending
 
 In the procurement process the department DF is responsible to calculate the standard prices (price estimates) of the products.
-„Marketing Innendienst“ MI: Sales Department
+## „Marketing Innendienst“ MI: Sales Department
 This department is responsible for ensuring coordination with the sales departments of Hazlenut’s key partners and for setting appropriate selling prices.
 In the procurement process the department MI create sales prices and maintains sales conditions in SAP.
 „Support, Projekte und Distribution“ LS: Logistic Support
