@@ -1,3 +1,30 @@
+## Dialogflow Description
+
+<p align=justify> To trigger the process in the process engine, a person from the R&D department is having a conversation with a Google Dialogflow Chatbot. The chatbot requests various information about the new launch such as the product’s name or additional specifications from the user. Advantages of collecting the data through the chatbot are to make data collection more entertaining, enhance the data completeness and ensure that the process is directly triggered as soon as all data is available. </p>
+ 
+The chatbot’s prototype entails three intents: the Default Fallback Intent, the Default Welcome Intent as well as an intent called Product Specifications. The Default Welcome Intent, furthermore, contains the two follow-up intents “Yes” and “no”. Behind these three intents, the chatbot is made-up of five entities, structuring and standardizing user inputs. The data collected by the chatbot is directly sent to Integromat in order to trigger the process in Camunda.
+
+### Overview of the Intents
+
+#### Default Fallback Intent
+Dialogflow’s default fallback intent was left untouched as, in case of a non-readable user answer, no specific chatbot reply was needed apart from the bot asking for the non-processible information again.
+
+#### Default Welcome Intent
+The default welcome intent was changed as to match the specific requirements of Hazlenut’s initial procurement process. The chatbot introduces itself as “Procuri” and informs the user that he is going to collect the data necessary to subsequently trigger and carry out the initial procurement process. As a very first question, the chatbot inquires whether the product the user is planning to specify is completely new or if it has already been sold by Hazlenut before. This is crucial as the follow-up intent “No” informs the user about the fact that only completely new products are covered by the initial procurement process, directs him to a discussion with their supervisor and terminates the data collection on the spot. In case of users trying to introduce existing sales articles to the initial procurement process, the process is stopped at its very first step of chatbot data collection without any human intervention. Only a “yes” answer to the first question triggers the intent “Product Specifications”, asking the user for the information necessary to subsequently start the initial procurement process.
+
+#### Product Specifications
+Through this intent, Procuri collects upfront all necessary data to launch the new product. As a conversation overview will be provided below, the technical details behind the intent Product specifications will only be roughly outlined here.
+The Parameters ProductionLocation and PackagingParty are quite straight-forward: through an easily understandable question, Procuri promots the user to enter the information outlined in the table below, standardizing user inputs through an entity carrying the same name as the respective parameter.
+As its name implies, the parameter ProductName prompts the user to specify the name of their product. As chosen names might be very individual, the prototype exemplarily simplified this parameter by pre-specifying user input’s to pipe, valve, watertap and armature by the eponymous entity. If taken to real-life use, users could be given greater freedom by choosing the system entity “any” for this prompt.
+The user’s input to PlannedLaunchDate is steered through the system entity “sys.date”, translating a wide array of potential user answers into the pre-defined date format yyyy-mm-dd and, by doing so, allowing for a later automated processing of the planned launch date.
+The entity “any” behind the prompt of ProductSpecification allows the user to freely enter any additional information he already knows about the product.
+All of the parameters listed here are mandatory inputs as they are marked as “required” and will be further used in the initial procurement process. As the chatbot, too, is a first prototype version of how it could look like in reality, the parameters, intents and entities could be further complemented by additional information needed by the company under observation.
+
+
+
+-------------------------------------------------------
+
+
 ## Integromat Scenarios of the Procurement Process of Hazlenut Ltd.
 
 Integromat scenarios serve the purpose of implementing service integration in the procurement of Hazlenut Ltd. 
