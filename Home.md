@@ -12,8 +12,8 @@ Wiki page for the kalari project team
 
 - [05 Technical Documentation](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation)
 
--- [5.1 Dialogflow Description](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#dialogflow-description)
+    -- [5.1 Dialogflow Description](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#dialogflow-description)
 
--- [5.2 Integromat Scenarios of the Procurement Process of Hazlenut Ltd.](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#integromat-scenarios-of-the-procurement-process-of-hazlenut-ltd)
+    -- [5.2 Integromat Scenarios of the Procurement Process of Hazlenut Ltd.](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#integromat-scenarios-of-the-procurement-process-of-hazlenut-ltd)
 
 - [06 Limitations and Outlook](https://github.com/DigiBP/DigiBP_Kalari/wiki/06-Limitations-and-Outlook)
