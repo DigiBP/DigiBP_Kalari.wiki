@@ -3,8 +3,8 @@
 ## Step 1: Digitalizing all Human Tasks
 <p align=justify> The group’s initial idea was simply to digitalize the existing process: instead of filling out the physical Laufblatt, users were directed to a form in Camunda requesting the necessary data for the initial procurement process. <\p>
 
-
-
+![Figure 3: Digitalizing the As-Is Process (Step 1)](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/To-Be-v2Part2.PNG)
+Figure 3: Digitalizing the As-Is Process (Step 1)
 
 <p align=justify> As depicted in Figure 3, however, the general process conduct, the parties involved and the steps taken, were left untouched, turning the group’s first achievement into the creation of a digital checklist based on the original process. The improvements brought to the process in this first digitalization of the data entry were twofold. Firstly, all of the initial process’ shortcomings associated with its physical basis in the form of the Laufblatt such as the risk of data loss or illegibility were mitigated. Secondly, this first step built the grounds for digitalized workflow automation. Instead of triggering the following task by sending the physical Laufblatt, the preceding unit receives a digital task in Camunda. Some first but still very simplistic aspects of standardization, digitalization as well as automation were introduced to the as-is process. <\p>
 
