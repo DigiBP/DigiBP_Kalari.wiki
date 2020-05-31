@@ -6,7 +6,7 @@ Integromat scenarios serve the purpose of implementing service integration in th
 In the first scenario the data collected by the chatbot is added as a new row in the spreadsheet “Basic Data Sheet Dialogflow” after which the procurement process is started by the second scenario.
 
 ![00_Figure_Dialogflow](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/00_Figure_Dialogflow.png)
-##### 00_Figure_Dialogflow
+##### 00 Figure Dialogflow
  
 The POST body sent to Integromat contains the following values:
 
@@ -23,7 +23,7 @@ The POST body sent to Integromat contains the following values:
 }<br>
 
 ![01_Figure_Start_Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/01_Figure_Start_Process.png)
-#### 01_Figure_Start_Process
+##### 01 Figure Start Process
  
 
 Starting the process in Camunda is triggered by the following HTTP Post request.
@@ -54,21 +54,21 @@ The POST body sent to Integromat to start the supplier quotation contains the fo
 }<br>
 
 ![02_1_Figure_Supplier_Quotation_Criteria](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_1_Figure_Supplier_Quotation_Criteria.png)
-#### 02_1_Figure_Supplier_Quotation_Criteria 
+##### 02.1 Figure Supplier Quotation Criteria 
 
 Suppliers with a high and medium ranking are selected to be sent a price quotation E-Mail.
 
 ![02_2_Figure_Supplier_Quotation_Address](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_2_Figure_Supplier_Quotation_Address.png)
-#### 02_2_Figure_Supplier_Quotation_Address
+##### 02.2 Figure Supplier Quotation Address
  
 
 The supplier E-Mail-address is collected from the tab “Supplier Address Information”.
 
 ![02_2_Figure_Supplier_Quotation_Mail](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_2_Figure_Supplier_Quotation_Mail.png)
-#### 02_3_Figure_Supplier_Quotation_Mail
+#### 02.3 Figure Supplier Quotation Mail
 
 ![02_4_Figure_Supplier_Quotation_Form](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_4_Figure_Supplier_Quotation_Form.png) 
-#### 02_4_Figure_Supplier_Quotation_Form
+#### 02.4 Figure Supplier Quotation Form
  
 
 By the automatically generated quotation request E-Mail, suppliers are asked to complete the “Quote Request Answer” form, collecting their price offering as well as the expected delivery dates of components.
@@ -76,7 +76,7 @@ Integration Production Preparation
 The production timeslot is scheduled in the production department’s calendar by adding the relevant production data to the spreadsheet “Production Preparation” (representing the department’s calendar).
 
 ![03_Figure_Product_Preparation](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/03_Figure_Product_Preparation.png)
-#### 03_Figure_Product_Preparation
+#### 03 Figure Product Preparation
  
 
 The POST body sent to Integromat to schedule the production timeslot contains the following values:
@@ -100,7 +100,7 @@ The POST body sent to Integromat to schedule the production timeslot contains th
 ### Integration Master Data Spreadsheet
 
 ![04_Figure_Integration_Master_Data](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/04_Figure_Integration_Master_Data.png)
-#### 04_Figure_Integration_Master_Data
+#### 04 Figure Integration Master Data
  
 
 Previously entered data in the spreadsheet “Basic Data Sheet Dialogflow” is inserted into the “Master Data Spreadsheet”, illustratively representing Hazelnut’s SAP.
@@ -119,7 +119,7 @@ The POST body sent to Integromat is:
 ### Get Data from Quotation Request
 
 ![07_Figure_Get_Data_Quotation](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/07_Figure_Get_Data_Quotation.png)
-#### 07_Figure_Get_Data_Quotation
+#### 05 Figure Get Data Quotation
  
 The quotation data received from the contacted suppliers is collected by the spreadsheet “Quote Request Answers” to be processed in Camunda.
 
@@ -140,7 +140,7 @@ An exemplary representation of the collected variables sent to Camunda reads as 
 
 
 ![08_Figure_Place_Order_Supplier](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/08_Figure_Place_Order_Supplier.png)
-#### 08_Figure_Place_Order_Supplier
+#### 06 Figure Place Order Supplier
  
 
 Order data from the selected supplier is collected in the spreadsheet “Quote Request Answer”. The order is sent to the supplier and, simultaneously, the spreadsheet “Master Data Spreadsheet” illustratively representing the company’s SAP is updated with this order data.
@@ -156,7 +156,7 @@ An example of the collected order data contains the following, illustrative valu
 ### Calculate material cost estimate and sales price
 
 ![09_Figure_Calculation](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/09_Figure_Calculation.png)
-#### 09_Figure_Calculation
+#### 07 Figure Calculation
  
 
 This scenario fulfills the function of calculating the material cost estimate and the sales price. The relevant data is looked for in the “Master Data Spreadsheet” (representing Hazelnuts’ SAP) and inserted into the “Calculation Spreadsheet”. The calculated values are updated in the “Master Data Sheet” and, simultaneously, sent to Camunda.
