@@ -75,7 +75,7 @@ By the automatically generated quotation request E-Mail, suppliers are asked to 
 Integration Production Preparation
 The production timeslot is scheduled in the production department’s calendar by adding the relevant production data to the spreadsheet “Production Preparation” (representing the department’s calendar).
 
-![03_Figure_Product_Preparation](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/03_Figure_Product_Preparation.png)
+![03_Figure_Product_Preparation](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/03_Figure_Product_Preparation.png)
 #### 03 Figure Product Preparation
  
 
