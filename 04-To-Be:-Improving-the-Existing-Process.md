@@ -47,6 +47,8 @@ In addition to reducing the manual effort needed, this brings standardization an
 Automatic price calculation
 Based on suppliers’ prices, a product cost sales price is calculated including a surcharge for Indirect materials and indirect labour costs, administrative and selling overhead cost allocation and a profit margin.</p>
 
+##### Calculation Scheme
+![Figure 4: Calculation Scheme](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Calculation%20Scheme.png)
 
 <p align=justify> The final sales-price is therefore automatically calculated. This entails various advantages: firstly, potential calculation errors are avoided. Secondly, the automated price calculation allows for a hard-coded application of business rules such as the profit margin usually added to a product. Human judgement and individual considerations are avoided.</p>
 
