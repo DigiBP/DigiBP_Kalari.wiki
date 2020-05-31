@@ -3,7 +3,7 @@
 ## Step 1: Digitalizing all Human Tasks
 <p align=justify> The group’s initial idea was simply to digitalize the existing process: instead of filling out the physical Laufblatt, users were directed to a form in Camunda requesting the necessary data for the initial procurement process. <\p>
 
-![Figure 3: Digitalizing the As-Is Process (Step 1)](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/To-Be-V1Part1)
+![Figure 3: Digitalizing the As-Is Process (Step 1)](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/To-Be-V1%204Part1)
 ![Figure 3: Digitalizing the As-Is Process (Step 1)](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/To-Be-v2Part2.PNG)
 Figure 3: Digitalizing the As-Is Process (Step 1)
 
@@ -11,7 +11,7 @@ Figure 3: Digitalizing the As-Is Process (Step 1)
 
 ## Step 2: Creating the To-Be Process through Automation
 
-![Figure 4: Automated To-Be Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Figure4.png)
+![Figure 4: Automated To-Be Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Figure%204.png)
 
 ####Figure 4: Automated To-Be Process
 
