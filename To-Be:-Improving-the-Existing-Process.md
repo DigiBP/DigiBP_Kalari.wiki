@@ -1,6 +1,6 @@
-<p align=justify> Digitalization of Hazlenut’s initial procurement process took place in two broad steps. In a first stage, the human tasks were digitalized. However, the group soon realized that simply digitalizing human tasks was not enough to fully leverage the potential of advancements inherent in the as-is process. In a second step, therefore, the overarching process was looked at from the angle of general improvements such as erasing redundant steps as well as further efficiency and effectiveness gains to be realized through smart automation.
+<p align=justify> Digitalization of Hazlenut’s initial procurement process took place in two broad steps. In a first stage, the human tasks were digitalized. However, the group soon realized that simply digitalizing human tasks was not enough to fully leverage the potential of advancements inherent in the as-is process. In a second step, therefore, the overarching process was looked at from the angle of general improvements such as erasing redundant steps as well as further efficiency and effectiveness gains to be realized through smart automation.<\p>
 ## Step 1: Digitalizing all Human Tasks
-The group’s initial idea was simply to digitalize the existing process: instead of filling out the physical Laufblatt, users were directed to a form in Camunda requesting the necessary data for the initial procurement process. <\p>
+<p align=justify> The group’s initial idea was simply to digitalize the existing process: instead of filling out the physical Laufblatt, users were directed to a form in Camunda requesting the necessary data for the initial procurement process. <\p>
 
 
 
