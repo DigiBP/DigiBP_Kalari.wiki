@@ -1,7 +1,8 @@
 ### **Welcome to the DigiBP_Kalari wiki!**
 
-Wiki page for the kalari project team
+This is the Wiki space containing all relevant project information of the digitization project from team Kalari.
 
+### Contents
 - [01 Project context, Domain and Scenario](https://github.com/DigiBP/DigiBP_Kalari/wiki/01-Project-context,-Domain-and-Scenario)
 
 - [02 The Parties Involved: Departments Concerned](https://github.com/DigiBP/DigiBP_Kalari/wiki/02-The-Parties-Involved:-Departments-Concerned)
