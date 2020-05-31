@@ -20,7 +20,7 @@ The user’s input to PlannedLaunchDate is steered through the system entity “
 The entity “any” behind the prompt of ProductSpecification allows the user to freely enter any additional information he already knows about the product.
 All of the parameters listed here are mandatory inputs as they are marked as “required” and will be further used in the initial procurement process. As the chatbot, too, is a first prototype version of how it could look like in reality, the parameters, intents and entities could be further complemented by additional information needed by the company under observation.
 
-
+### Overview of the conversation in Dialogflow
 
 -------------------------------------------------------
 
