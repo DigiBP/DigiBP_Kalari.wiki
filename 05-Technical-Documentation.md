@@ -1,7 +1,10 @@
 ## Dialogflow Description
 
 <p align=justify> To trigger the process in the process engine, a person from the R&D department is having a conversation with a Google Dialogflow Chatbot. The chatbot requests various information about the new launch such as the product’s name or additional specifications from the user. Advantages of collecting the data through the chatbot are to make data collection more entertaining, enhance the data completeness and ensure that the process is directly triggered as soon as all data is available. </p>
- 
+
+![Fields for basic data sheet](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/00_Fields_for_basic_data_sheet.png)
+##### 00 Fields for basic data sheet
+
 The chatbot’s prototype entails three intents: the Default Fallback Intent, the Default Welcome Intent as well as an intent called Product Specifications. The Default Welcome Intent, furthermore, contains the two follow-up intents “Yes” and “no”. Behind these three intents, the chatbot is made-up of five entities, structuring and standardizing user inputs. The data collected by the chatbot is directly sent to Integromat in order to trigger the process in Camunda.
 
 ### Overview of the Intents
@@ -21,7 +24,11 @@ The entity “any” behind the prompt of ProductSpecification allows the user t
 All of the parameters listed here are mandatory inputs as they are marked as “required” and will be further used in the initial procurement process. As the chatbot, too, is a first prototype version of how it could look like in reality, the parameters, intents and entities could be further complemented by additional information needed by the company under observation.
 
 ### Overview of the conversation in Dialogflow
+![01 Overview of the conversation in Dialogflow ](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/01_Overview_of_the_conversation_in_Dialogflow.png)
+##### 01 Overview of the conversation in Dialogflow 
 
+![02 Overview of the conversation in Dialogflow](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_Overview_of_the_conversation_in_Dialogflow.png)
+##### 02 Overview of the conversation in Dialogflow Part 2
 -------------------------------------------------------
 
 
