@@ -11,7 +11,7 @@ Figure 3: Digitalizing the As-Is Process (Step 1)
 
 ## Step 2: Creating the To-Be Process through Automation
 
-![Figure 4: Automated To-Be Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Figure%204.png)
+![Figure 4: Automated To-Be Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Automated%20To-Be%20Process.png)
 
 ####Figure 4: Automated To-Be Process
 
