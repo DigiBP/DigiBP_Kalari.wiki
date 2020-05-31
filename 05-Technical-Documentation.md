@@ -28,28 +28,28 @@ The POST body sent to Integromat contains the following values:
 Starting the process in Camunda is triggered by the following HTTP Post request.
 
 The body of the HTTP POST Request with exemplary values is:
-{
-"variables": {"productName" : {"value" : "pipe", "type": "String"},
-"ProductSpecification" : {"value" : "100x20x30", "type": "String"},
-"newProduct" : {"value" : "Yes", "type": "String"},
-"inhouseproduction" : {"value" : "Yes", "type": "String"},
-"comment" : {"value" : "urgent", "type": "String"},
-"testreport" : {"value" : "freetext", "type": "String"},
-"latestarrivaldate" : {"value" : "24.07.2020", "type": "String"},
-"productioncw" : {"value" : "29-2020", "type": "String"},
-"plannedLaunch" : {"value" : "07.08.2020","type": "String"}
-}
+{<br>
+"variables": {"productName" : {"value" : "pipe", "type": "String"},<br>
+"ProductSpecification" : {"value" : "100x20x30", "type": "String"},<br>
+"newProduct" : {"value" : "Yes", "type": "String"},<br>
+"inhouseproduction" : {"value" : "Yes", "type": "String"},<br>
+"comment" : {"value" : "urgent", "type": "String"},<br>
+"testreport" : {"value" : "freetext", "type": "String"},<br>
+"latestarrivaldate" : {"value" : "24.07.2020", "type": "String"},<br>
+"productioncw" : {"value" : "29-2020", "type": "String"},<br>
+"plannedLaunch" : {"value" : "07.08.2020","type": "String"}<br>
+}<br>
 
 ### Supplier Quotation Request
 This scenario looks for the suppliers offering the previously entered products by accessing the spreadsheet “Supplier Product Information” containing information on suppliers, their products, prices and qualities.
 
 The POST body sent to Integromat to start the supplier quotation contains the following values:
 
-{
-"productName": productName,
-"ProductSpecification": ProductSpecification,
-"latestarrivaldate": latestarrivaldate,
-}
+{<br>
+"productName": productName,<br>
+"ProductSpecification": ProductSpecification,<br>
+"latestarrivaldate": latestarrivaldate,<br>
+}<br>
 
 #### 02_1_Figure_Supplier_Quotation_Criteria 
 
@@ -73,21 +73,21 @@ The production timeslot is scheduled in the production department’s calendar b
  
 
 The POST body sent to Integromat to schedule the production timeslot contains the following values:
-{
-"material1": material1,
-"amountmaterial1": amountmaterial1,
-"material2": material2,
-"amountmaterial2": amountmaterial2,
-"material3": material3,
-"amountmaterial3": amountmaterial3,
-"material4": material4,
-"amountmaterial4": amountmaterial4,
-"hours": hours,
-"productName": productName,
-"ProductSpecification": ProductSpecification,
-"plannedLaunch": plannedLaunch,
-"productioncw": productioncw
-}
+{<br>
+"material1": material1,<br>
+"amountmaterial1": amountmaterial1,<br>
+"material2": material2,<br>
+"amountmaterial2": amountmaterial2,<br>
+"material3": material3,<br>
+"amountmaterial3": amountmaterial3,<br>
+"material4": material4,<br>
+"amountmaterial4": amountmaterial4,<br>
+"hours": hours,<br>
+"productName": productName,<br>
+"ProductSpecification": ProductSpecification,<br>
+"plannedLaunch": plannedLaunch,<br>
+"productioncw": productioncw<br>
+}<br>
 
 ### Integration Master Data Spreadsheet
 
@@ -97,14 +97,14 @@ The POST body sent to Integromat to schedule the production timeslot contains th
 Previously entered data in the spreadsheet “Basic Data Sheet Dialogflow” is inserted into the “Master Data Spreadsheet”, illustratively representing Hazelnut’s SAP.
 
 The POST body sent to Integromat is:
-{
-"productName": productName,
-“PrdouctSpecification”: ProductSpecification,
-"plannedLaunch": plannedLaunch,
-"newProduct": newProduct,
-"inhouseproduction": inhouseproduction,
-"articleNumber": articleNumber
-}
+{<br>
+"productName": productName,<br>
+“PrdouctSpecification”: ProductSpecification,<br>
+"plannedLaunch": plannedLaunch,<br>
+"newProduct": newProduct,<br>
+"inhouseproduction": inhouseproduction,<br>
+"articleNumber": articleNumber<br>
+}<br>
 
 ### Get Data from Quotation Request
 
@@ -114,16 +114,16 @@ The POST body sent to Integromat is:
 The quotation data received from the contacted suppliers is collected by the spreadsheet “Quote Request Answers” to be processed in Camunda.
 
 An exemplary representation of the collected variables sent to Camunda reads as follows:
-{
-"priceperUnitCheap":"16",
-"minimumQuantityCheap":"10",
-"earliestDeliveryCheap":"3 Weeks",
-"supplierCheap":"supplier8",
-"priceperUnitFast":"16",
-"minimumQuantityFast":"10",
-"earliestDeliveryFast":"3 Weeks",
-"supplierFast":"supplier8"
-}
+{<br>
+"priceperUnitCheap":"16",<br>
+"minimumQuantityCheap":"10",<br>
+"earliestDeliveryCheap":"3 Weeks",<br>
+"supplierCheap":"supplier8",<br>
+"priceperUnitFast":"16",<br>
+"minimumQuantityFast":"10",<br>
+"earliestDeliveryFast":"3 Weeks",<br>
+"supplierFast":"supplier8"<br>
+}<br>
 
 ### Place Order at Supplier
 #### 08_Figure_Place_Order_Supplier
@@ -131,12 +131,12 @@ An exemplary representation of the collected variables sent to Camunda reads as 
 
 Order data from the selected supplier is collected in the spreadsheet “Quote Request Answer”. The order is sent to the supplier and, simultaneously, the spreadsheet “Master Data Spreadsheet” illustratively representing the company’s SAP is updated with this order data.
 An example of the collected order data contains the following, illustrative values:
-{
-“supplier_selected”:”supplier6”;
-“productName”:”valve”,
-“ProductSpecification”:”100x20x30”,
-“orderQuantity”:”100”
-}
+{<br>
+“supplier_selected”:”supplier6”;<br>
+“productName”:”valve”,<br>
+“ProductSpecification”:”100x20x30”,<br>
+“orderQuantity”:”100”<br>
+}<br>
 
 ### Calculate material cost estimate and sales price
 
@@ -146,10 +146,10 @@ An example of the collected order data contains the following, illustrative valu
 This scenario fulfills the function of calculating the material cost estimate and the sales price. The relevant data is looked for in the “Master Data Spreadsheet” (representing Hazelnuts’ SAP) and inserted into the “Calculation Spreadsheet”. The calculated values are updated in the “Master Data Sheet” and, simultaneously, sent to Camunda.
 
 The Post request to Camunda contains the following exemplary values:
-{
-"IndirectMaterialLabourCosts":"2",
-"OverheadCostAllocation":"2",
-"ProductSelfCost":"14",
-"ProfitMargin":"3",
-"SalesPrice":"17"
-}
+{<br>
+"IndirectMaterialLabourCosts":"2",<br>
+"OverheadCostAllocation":"2",<br>
+"ProductSelfCost":"14",<br>
+"ProfitMargin":"3",<br>
+"SalesPrice":"17"<br>
+}<br>
