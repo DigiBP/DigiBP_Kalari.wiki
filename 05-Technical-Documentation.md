@@ -1,9 +1,9 @@
 #### Contents:
-[1. Dialogflow Description](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#dialogflow-description)
+[05.1 Dialogflow Description](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#dialogflow-description)
 
-[2. Integromat Scenarios of the Procurement Process of Hazlenut Ltd.](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#integromat-scenarios-of-the-procurement-process-of-hazlenut-ltd)
+[05.2 Integromat Scenarios of the Procurement Process of Hazlenut Ltd.](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation#integromat-scenarios-of-the-procurement-process-of-hazlenut-ltd)
 
-## Dialogflow Description
+## 05.1 Dialogflow Description
 
 <p align=justify> To trigger the process in the process engine, a person from the R&D department is having a conversation with a Google Dialogflow Chatbot. The chatbot requests various information about the new launch such as the product’s name or additional specifications from the user. Advantages of collecting the data through the chatbot are to make data collection more entertaining, enhance the data completeness and ensure that the process is directly triggered as soon as all data is available. </p>
 
@@ -35,7 +35,7 @@ All of the parameters listed here are mandatory inputs as they are marked as “
 -------------------------------------------------------
 
 
-## Integromat Scenarios of the Procurement Process of Hazlenut Ltd.
+## 05.2 Integromat Scenarios of the Procurement Process of Hazlenut Ltd.
 
 Integromat scenarios serve the purpose of implementing service integration in the procurement of Hazlenut Ltd. 
 
