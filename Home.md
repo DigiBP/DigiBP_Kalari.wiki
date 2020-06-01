@@ -1,6 +1,6 @@
 ### **Welcome to the DigiBP_Kalari wiki!**
 
-<p align=justify> In this wiki the project digitalizing and automation of the procurement process of the fictional company Hazlenut Ltd. is documented. The project and wiki were accomplished as group assignment in the module "Digitalization of Business Processes (SS20)" at the University of Applied Sciences Northwestern Switzerland (FHNW). If you want to know more about the process, the tools and technologies worked with, we invite you to start reading the wiki. </p>
+<p align=justify> In this wiki the project digitalizing and automation of the procurement process of the fictional company Hazlenut Ltd. is documented. The project team involves **Philipp Kempter**, **Salome Knecht** and **Esther Zaugg**. The project and wiki were accomplished as group assignment in the module "Digitalization of Business Processes (SS20)" at the University of Applied Sciences Northwestern Switzerland (FHNW). If you want to know more about the process, the tools and technologies worked with, we invite you to start reading the wiki. </p>
 
 ### Content
 - [01 Project context, Domain and Scenario](https://github.com/DigiBP/DigiBP_Kalari/wiki/01-Project-context,-Domain-and-Scenario)
