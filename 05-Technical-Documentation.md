@@ -108,7 +108,8 @@ The supplier E-Mail-address is collected from the tab “Supplier Address Inform
 ![02_4_Figure_Supplier_Quotation_Form](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_4_Figure_Supplier_Quotation_Form.png) 
 
 By the automatically generated quotation request E-Mail, suppliers are asked to complete the “Quote Request Answer” form, collecting their price offering as well as the expected delivery dates of components.
-Integration Production Preparation
+
+### Integration Production Preparation
 The production timeslot is scheduled in the production department’s calendar by adding the relevant production data to the spreadsheet “Production Preparation” (representing the department’s calendar).
 
 ##### 03 Figure Product Preparation
