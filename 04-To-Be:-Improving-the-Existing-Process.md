@@ -58,3 +58,5 @@ Based on suppliers’ prices, a product cost sales price is calculated including
 ### Additional Improvements
 <p align=justify> In addition to the drastically reducing manual human intervention and therefore increasing Hazlenut’s efficiency, step 2 of automating the process has resulted in a decrease of the process’ complexity. Comparing Figure 3 with Figure 4 reveals, for example, that the overall number of human tasks was reduced from 17 to 5. Removing redundancies (such as having two departments amending the dispatch data in the first process versions) as well as leaving aside three departments has resulted in a much leaner and clearer overall process structure. In this argumentation, however, the reader has to take into account that the group has put their focus of the procurement tasks as such, leaving aside the formerly included activities by i.e. the logistics department.</p>
 
+#### Link to the next section:
+[05 Technical Documentation](https://github.com/DigiBP/DigiBP_Kalari/wiki/05-Technical-Documentation)
