@@ -47,7 +47,7 @@ In the first scenario the data collected by the chatbot is added as a new row in
 
  
 The POST body sent to Integromat contains the following values:
-``````
+```
 {
 "productName": productName,
 "ProductSpecification": ProductSpecification,
@@ -144,16 +144,16 @@ The POST body sent to Integromat to schedule the production timeslot contains th
 Previously entered data in the spreadsheet “Basic Data Sheet Dialogflow” is inserted into the “Master Data Spreadsheet”, illustratively representing Hazelnut’s SAP.
 
 The POST body sent to Integromat is:
-
-{<br>
-"productName": productName,<br>
-“PrdouctSpecification”: ProductSpecification,<br>
-"plannedLaunch": plannedLaunch,<br>
-"newProduct": newProduct,<br>
-"inhouseproduction": inhouseproduction,<br>
-"articleNumber": articleNumber<br>
-}<br>
-
+```
+{
+"productName": productName,
+“PrdouctSpecification”: ProductSpecification,
+"plannedLaunch": plannedLaunch,
+"newProduct": newProduct,
+"inhouseproduction": inhouseproduction,
+"articleNumber": articleNumber
+}
+```
 ### Get Data from Quotation Request
 
 ##### 05 Figure Get Data Quotation
@@ -162,18 +162,18 @@ The POST body sent to Integromat is:
 The quotation data received from the contacted suppliers is collected by the spreadsheet “Quote Request Answers” to be processed in Camunda.
 
 An exemplary representation of the collected variables sent to Camunda reads as follows:
-
-{<br>
-"priceperUnitCheap":"16",<br>
-"minimumQuantityCheap":"10",<br>
-"earliestDeliveryCheap":"3 Weeks",<br>
-"supplierCheap":"supplier8",<br>
-"priceperUnitFast":"16",<br>
-"minimumQuantityFast":"10",<br>
-"earliestDeliveryFast":"3 Weeks",<br>
-"supplierFast":"supplier8"<br>
-}<br>
-
+```
+{
+"priceperUnitCheap":"16",
+"minimumQuantityCheap":"10",
+"earliestDeliveryCheap":"3 Weeks",
+"supplierCheap":"supplier8",
+"priceperUnitFast":"16",
+"minimumQuantityFast":"10",
+"earliestDeliveryFast":"3 Weeks",
+"supplierFast":"supplier8"
+}
+```
 ### Place Order at Supplier
 
 ##### 06 Figure Place Order Supplier
@@ -182,14 +182,14 @@ An exemplary representation of the collected variables sent to Camunda reads as 
 
 Order data from the selected supplier is collected in the spreadsheet “Quote Request Answer”. The order is sent to the supplier and, simultaneously, the spreadsheet “Master Data Spreadsheet” illustratively representing the company’s SAP is updated with this order data.
 An example of the collected order data contains the following, illustrative values:
-
-{<br>
-“supplier_selected”:”supplier6”;<br>
-“productName”:”valve”,<br>
-“ProductSpecification”:”100x20x30”,<br>
-“orderQuantity”:”100”<br>
-}<br>
-
+```
+{
+“supplier_selected”:”supplier6”;
+“productName”:”valve”,
+“ProductSpecification”:”100x20x30”,
+“orderQuantity”:”100”
+}
+```
 ### Calculate material cost estimate and sales price
 
 ##### 07 Figure Calculation
@@ -198,14 +198,14 @@ An example of the collected order data contains the following, illustrative valu
 This scenario fulfills the function of calculating the material cost estimate and the sales price. The relevant data is looked for in the “Master Data Spreadsheet” (representing Hazelnuts’ SAP) and inserted into the “Calculation Spreadsheet”. The calculated values are updated in the “Master Data Sheet” and, simultaneously, sent to Camunda.
 
 The Post request to Camunda contains the following exemplary values:
-
+```
 {<br>
-"IndirectMaterialLabourCosts":"2",<br>
-"OverheadCostAllocation":"2",<br>
-"ProductSelfCost":"14",<br>
-"ProfitMargin":"3",<br>
-"SalesPrice":"17"<br>
-}<br>
-
+"IndirectMaterialLabourCosts":"2",
+"OverheadCostAllocation":"2",
+"ProductSelfCost":"14",
+"ProfitMargin":"3",
+"SalesPrice":"17"
+}
+```
 #### Link to the next section:
 [06 Limitations and Outlook](https://github.com/DigiBP/DigiBP_Kalari/wiki/06-Limitations-and-Outlook)
