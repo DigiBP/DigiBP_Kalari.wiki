@@ -18,3 +18,6 @@ There is, furthermore, no control over the data filled into the Laufblatt. It mi
 
 <p align=justify> Communication between both, internal and external parties furthermore takes place on an individual, non-structured or controlled basis. This, again, leaves room for interpretation and misunderstanding and for a non-completeness of the information sent or received. There is, furthermore, no centralized storage of E-Mail communication, leaving Hazlenut Ltd. with the risk of relying on individual’s mailboxes only.
 </p>
+
+#### Link to the next section:
+[04 To Be: Improving the Existing Process](https://github.com/DigiBP/DigiBP_Kalari/wiki/04-To-Be:-Improving-the-Existing-Process)
