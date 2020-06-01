@@ -66,7 +66,7 @@ The POST body sent to Integromat contains the following values:
 Starting the process in Camunda is triggered by the following HTTP Post request.
 
 The body of the HTTP POST Request with exemplary values is:
-
+```
 {<br>
 "variables": {"productName" : {"value" : "pipe", "type": "String"},<br>
 "ProductSpecification" : {"value" : "100x20x30", "type": "String"},<br>
@@ -78,7 +78,7 @@ The body of the HTTP POST Request with exemplary values is:
 "productioncw" : {"value" : "29-2020", "type": "String"},<br>
 "plannedLaunch" : {"value" : "07.08.2020","type": "String"}<br>
 }<br>
-
+```
 ### Supplier Quotation Request
 This scenario looks for the suppliers offering the previously entered products by accessing the spreadsheet “Supplier Product Information” containing information on suppliers, their products, prices and qualities.
 
