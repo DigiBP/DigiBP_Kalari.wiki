@@ -8,3 +8,6 @@
 
 ### Figure 1: The Strategic Process’ Three Main Sections
 ![Figure 1: The Strategic Process’ Three Main Sections](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Figure_%20Initial%20Procurement_Process.png)
+
+#### Link to the next section:
+[02 The Parties Involved: Departments Concerned](https://github.com/DigiBP/DigiBP_Kalari/wiki/02-The-Parties-Involved:-Departments-Concerned)
