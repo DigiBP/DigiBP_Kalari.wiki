@@ -14,7 +14,7 @@
 ### Overview of the Intents
 
 #### Default Fallback Intent
-Dialogflow’s default fallback intent was left untouched as, in case of a non-readable user answer, no specific chatbot reply was needed apart from the bot asking for the non-processible information again.
+<p align=justify> Dialogflow’s default fallback intent was left untouched as, in case of a non-readable user answer, no specific chatbot reply was needed apart from the bot asking for the non-processible information again. </p>
 
 #### Default Welcome Intent
 <p align=justify> The default welcome intent was changed as to match the specific requirements of Hazlenut’s initial procurement process. The chatbot introduces itself as “Procuri” and informs the user that he is going to collect the data necessary to subsequently trigger and carry out the initial procurement process. As a very first question, the chatbot inquires whether the product the user is planning to specify is completely new or if it has already been sold by Hazlenut before. This is crucial as the follow-up intent “No” informs the user about the fact that only completely new products are covered by the initial procurement process, directs him to a discussion with their supervisor and terminates the data collection on the spot. In case of users trying to introduce existing sales articles to the initial procurement process, the process is stopped at its very first step of chatbot data collection without any human intervention. Only a “yes” answer to the first question triggers the intent “Product Specifications”, asking the user for the information necessary to subsequently start the initial procurement process. </p>
