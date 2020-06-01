@@ -47,19 +47,19 @@ In the first scenario the data collected by the chatbot is added as a new row in
 
  
 The POST body sent to Integromat contains the following values:
-
-{<br>
-"productName": productName,<br>
-"ProductSpecification": ProductSpecification,<br>
-"newProduct": newProduct,<br>
-"inhouseproduction": inhouseproduction,<br>
-"comment": comment,<br>
-"testreport": testreport,<br>
-"latestarrivaldate": latestarrivaldate,<br>
-"productioncw": productioncw,<br>
-"plannedLaunch": plannedLaunch,<br>
-}<br>
-
+``````
+{
+"productName": productName,
+"ProductSpecification": ProductSpecification,
+"newProduct": newProduct,
+"inhouseproduction": inhouseproduction,
+"comment": comment,
+"testreport": testreport,
+"latestarrivaldate": latestarrivaldate,
+"productioncw": productioncw,
+"plannedLaunch": plannedLaunch,
+}
+```
 ##### 01 Figure Start Process
 ![01_Figure_Start_Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/01_Figure_Start_Process.png)
 
@@ -67,29 +67,29 @@ Starting the process in Camunda is triggered by the following HTTP Post request.
 
 The body of the HTTP POST Request with exemplary values is:
 ```
-{<br>
-"variables": {"productName" : {"value" : "pipe", "type": "String"},<br>
-"ProductSpecification" : {"value" : "100x20x30", "type": "String"},<br>
-"newProduct" : {"value" : "Yes", "type": "String"},<br>
-"inhouseproduction" : {"value" : "Yes", "type": "String"},<br>
-"comment" : {"value" : "urgent", "type": "String"},<br>
-"testreport" : {"value" : "freetext", "type": "String"},<br>
-"latestarrivaldate" : {"value" : "24.07.2020", "type": "String"},<br>
-"productioncw" : {"value" : "29-2020", "type": "String"},<br>
-"plannedLaunch" : {"value" : "07.08.2020","type": "String"}<br>
-}<br>
+{
+"variables": {"productName" : {"value" : "pipe", "type": "String"},
+"ProductSpecification" : {"value" : "100x20x30", "type": "String"},
+"newProduct" : {"value" : "Yes", "type": "String"},
+"inhouseproduction" : {"value" : "Yes", "type": "String"},
+"comment" : {"value" : "urgent", "type": "String"},
+"testreport" : {"value" : "freetext", "type": "String"},
+"latestarrivaldate" : {"value" : "24.07.2020", "type": "String"},
+"productioncw" : {"value" : "29-2020", "type": "String"},
+"plannedLaunch" : {"value" : "07.08.2020","type": "String"}
+}
 ```
 ### Supplier Quotation Request
 This scenario looks for the suppliers offering the previously entered products by accessing the spreadsheet “Supplier Product Information” containing information on suppliers, their products, prices and qualities.
 
 The POST body sent to Integromat to start the supplier quotation contains the following values:
-
-{<br>
-"productName": productName,<br>
-"ProductSpecification": ProductSpecification,<br>
-"latestarrivaldate": latestarrivaldate,<br>
-}<br>
-
+```
+{
+"productName": productName,
+"ProductSpecification": ProductSpecification,
+"latestarrivaldate": latestarrivaldate,
+}
+```
 ##### 02.1 Figure Supplier Quotation Criteria 
 ![02_1_Figure_Supplier_Quotation_Criteria](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/02_1_Figure_Supplier_Quotation_Criteria.png)
 
@@ -117,23 +117,23 @@ The production timeslot is scheduled in the production department’s calendar b
  
 
 The POST body sent to Integromat to schedule the production timeslot contains the following values:
-
-{<br>
-"material1": material1,<br>
-"amountmaterial1": amountmaterial1,<br>
-"material2": material2,<br>
-"amountmaterial2": amountmaterial2,<br>
-"material3": material3,<br>
-"amountmaterial3": amountmaterial3,<br>
-"material4": material4,<br>
-"amountmaterial4": amountmaterial4,<br>
-"hours": hours,<br>
-"productName": productName,<br>
-"ProductSpecification": ProductSpecification,<br>
-"plannedLaunch": plannedLaunch,<br>
-"productioncw": productioncw<br>
-}<br>
-
+```
+{
+"material1": material1,
+"amountmaterial1": amountmaterial1,
+"material2": material2,
+"amountmaterial2": amountmaterial2,
+"material3": material3,
+"amountmaterial3": amountmaterial3,
+"material4": material4,
+"amountmaterial4": amountmaterial4,
+"hours": hours,
+"productName": productName,
+"ProductSpecification": ProductSpecification,
+"plannedLaunch": plannedLaunch,
+"productioncw": productioncw
+}
+```
 ### Integration Master Data Spreadsheet
 
 ##### 04 Figure Integration Master Data
