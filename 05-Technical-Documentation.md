@@ -205,3 +205,6 @@ The Post request to Camunda contains the following exemplary values:
 "ProfitMargin":"3",<br>
 "SalesPrice":"17"<br>
 }<br>
+
+#### Link to the next section:
+[06 Limitations and Outlook](https://github.com/DigiBP/DigiBP_Kalari/wiki/06-Limitations-and-Outlook)
