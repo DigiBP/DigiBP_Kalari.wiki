@@ -47,7 +47,7 @@
 
 <p align=justify> In the procurement process the department creates the article in the ERP (SAP) and checks the data in SAP for completeness.</p>
 
-## „Finanzen und Controlling“ DF:
+## „Finanzen und Controlling“ DF: Finance Department
 <p align=justify> Very generally, the DF ensures an effective management of the company’s financial matters. Its main responsibilities are: </p>
 
 -	Ensuring Hazlenut Ltd.’s effective financial management
