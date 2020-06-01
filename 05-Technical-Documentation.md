@@ -9,7 +9,7 @@
 
 ![Fields for basic data sheet](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/00_Fields_for_basic_data_sheet.png)
 
-The chatbot’s prototype entails three intents: the Default Fallback Intent, the Default Welcome Intent as well as an intent called Product Specifications. The Default Welcome Intent, furthermore, contains the two follow-up intents “Yes” and “no”. Behind these three intents, the chatbot is made-up of five entities, structuring and standardizing user inputs. The data collected by the chatbot is directly sent to Integromat in order to trigger the process in Camunda.
+<p align=justify> The chatbot’s prototype entails three intents: the Default Fallback Intent, the Default Welcome Intent as well as an intent called Product Specifications. The Default Welcome Intent, furthermore, contains the two follow-up intents “Yes” and “no”. Behind these three intents, the chatbot is made-up of five entities, structuring and standardizing user inputs. The data collected by the chatbot is directly sent to Integromat in order to trigger the process in Camunda.</p>
 
 ### Overview of the Intents
 
