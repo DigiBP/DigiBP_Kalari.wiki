@@ -212,16 +212,19 @@ The Post request to Camunda contains the following exemplary values:
 <p align=justify>
 The automated supplier selection was done with a combination of Google Spreadsheet and Integromat. First a supply chain management spreadsheet was created in order to display which supplier offers which product. Then the quality and the price were categorized in a scale from 1-3 where 1 stands for a bad quality and a high price and 3 stands for a very good quality and a very good price. Thus, the highest rating for a supplier would be a 6. As the prices and the quality for different products can differ, the evaluation was done for each product line.
 </p>
-
+![Supplier Selection 1](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%201.png)
 <p align=justify>
 In Integromat we used search row in order to find all suppliers which offer the product ant then used the function “set up a filter” so that quotation requests are only sent to supplier with a medium or high as a ranking. </p>
 
+![Supplier Selection 2](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%202.png)
 
 <p align=justify> With the help of the data in the supply chain management system a individualized mail is sent to all valid suppliers. In the mail is a link to the quotation tool (a Google Form) where the suppliers can enter their product offering.</p>
 
+![Supplier Selection 3](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%203.png)
 
 <p align=justify> After collecting all supplier quotations in the google spreadsheet later the Integromat Webhook is triggered to automatically find the cheapest offer and the offer fastest available. This is done with search row and giving out the row ordered accessing by earliest Delivery or price per unit. </p>
 
+![07_Figure_Get_Data_Quotation](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/07_Figure_Get_Data_Quotation.png)
 
 #### Link to the next section:
 [06 Limitations and Outlook](https://github.com/DigiBP/DigiBP_Kalari/wiki/06-Limitations-and-Outlook)
