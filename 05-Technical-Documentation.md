@@ -218,22 +218,22 @@ The automated supplier selection was done with a combination of Google Spreadshe
 ![Supplier Selection 1](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%201.png)
 
 <p align=justify>
-In Integromat we used search row in order to find all suppliers which offer the product ant then used the function “set up a filter” so that quotation requests are only sent to supplier with a medium or high as a ranking. </p>
+In Integromat we used search row in order to find all suppliers which offer the product and then used the function “set up a filter” so that quotation requests are only sent to supplier with a medium or high as a ranking. </p>
 
 ![Supplier Selection 2](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%202.png)
 
-<p align=justify> With the help of the data in the supply chain management system a individualized mail is sent to all valid suppliers. In the mail is a link to the quotation tool (a Google Form) where the suppliers can enter their product offering.</p>
+<p align=justify> With the help of the data in the supply chain management system an individualized mail is sent to all valid suppliers. In the mail is a link to the quotation tool (a Google Form) where the suppliers can enter their product offering.</p>
 
 ![Supplier Selection 3](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%203.png)
 
 
 ![Mail Request](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%205.png)
 
-<p align=justify> After collecting all supplier quotations in the google spreadsheet later the Integromat Webhook is triggered to automatically find the cheapest offer and the offer fastest available. This is done with search row and giving out the row ordered accessing by earliest Delivery or price per unit. </p>
+<p align=justify> After collecting all supplier quotations in the google spreadsheet later the Integromat Webhook is triggered to automatically find the cheapest offer and the offer fastest available. This is done with search row and giving out the row ordered accessing by earliest delivery or price per unit. </p>
 
 ![07_Figure_Get_Data_Quotation](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/07_Figure_Get_Data_Quotation.png)
 
-<p align=justify> After the responsible procurement manager decides from which supplier he/she would like to order a order placement mail is sent. </p>
+<p align=justify> After the responsible procurement manager decides from which supplier he/she would like to order an order placement mail is sent. </p>
 
 ![Order Placement](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%204.png)
 
