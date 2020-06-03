@@ -52,7 +52,8 @@ In addition to reducing the manual effort needed, this brings standardization an
 
 ### Send Order to Production
 <p align=justify> In the form of a standardized E-Mail summarizing the necessary details, the production order is automatically sent to the production department, formally kicking-off the production process.
-Automatic price calculation
+
+### Automatic price calculation
 Based on suppliers’ prices, a product cost sales price is calculated including a surcharge for indirect materials and indirect labour costs, administrative and selling overhead cost allocation and a profit margin.</p>
 
 ##### Calculation Scheme
