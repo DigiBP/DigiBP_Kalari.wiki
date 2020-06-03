@@ -1,3 +1,7 @@
+## Involved Departments
+![Involved Parties](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Additional%20Data/Departments_v2.jpg)
+
+
 ## “Produktmanagement” EP: The Product Management
 <p align=justify> The EP is the interface between Hazlenut Ltd. and its external clients. In other words, the department ensures that client’s demands and requirements related to the company’s product assortment are reflected and taken care of internally. The team’s main tasks are:</p>
 
