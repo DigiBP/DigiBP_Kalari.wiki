@@ -11,9 +11,13 @@ Figure 3: Digitalizing the As-Is Process (Step 1)
 
 ## Step 2: Creating the To-Be Process through Automation
 
-![Figure 4: Automated To-Be Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Automated%20To-Be%20Process.png)
+### Process Walk Through Video on Youtube
+In order to give the reader a clear overview on how the automated process is working we created a video:
+
+[![Process Walk Through](http://img.youtube.com/vi/KHl9jh_oFlo/0.jpg)](http://www.youtube.com/watch?v=KHl9jh_oFlo "Process Walk Through")
 
 #### Figure 4: Automated To-Be Process
+![Figure 4: Automated To-Be Process](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Automated%20To-Be%20Process.png)
 
 ### Introducing a Chatbot to the Data Collection
 <p align=justify>As a very first additional improvement, the formerly manually filling out of the Camunda form was taken over by a newly implemented chatbot.
