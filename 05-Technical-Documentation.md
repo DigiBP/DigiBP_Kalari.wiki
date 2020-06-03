@@ -218,7 +218,7 @@ The automated supplier selection was done with a combination of Google Spreadshe
 ![Supplier Selection 1](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%201.png)
 
 <p align=justify>
-In Integromat we used search row in order to find all suppliers which offer the product and then used the function “set up a filter” so that quotation requests are only sent to supplier with a medium or high as a ranking. </p>
+In Integromat we used search row in order to find all suppliers which offer the product and then used the function “set up a filter” so that quotation requests are only sent to supplier with a medium or high ranking. </p>
 
 ![Supplier Selection 2](https://github.com/DigiBP/DigiBP_Kalari/blob/master/Wiki/Images/Supplier%20Selection%202.png)
 
